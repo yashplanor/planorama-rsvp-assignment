@@ -27,11 +27,11 @@ The full project description, requirements, and detailed instructions are on Not
 
 5. **Deploy your app on Vercel** ([https://vercel.com/](https://vercel.com/)) or similar free hosting.
 
-6. **Submit the following by \[Deadline]:**
+6. **Please submit the following links within the Job Posting by Friday, 26th September 2025:**
 
    * Link to your forked GitHub repo.
    * Link to your live deployed app.
-   * Short Loom/YouTube/Drive video walking through your app.
+   * Short Loom/YouTube/Drive video link walking through your app.
 
 ```
 
